@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musa George | Contact</title>
+    <link rel="icon" href="https://fav.farm/👋" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">MUSA<span>.</span></a>
+            <div class="links">
+                <a href="index.html">About</a>
+                <a href="work.html">Work</a>
+                <a href="contact.html" class="nav-btn active">Say Hello</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="display: flex; justify-content: center;">
+        <div class="card" style="max-width: 500px; text-align: center;">
+            <i class="fas fa-paper-plane" style="font-size: 3rem; color: var(--gold); margin-bottom: 20px;"></i>
+            <h2>Let's <span>Connect.</span></h2>
+            <p style="color: var(--text-dim); margin-bottom: 30px;">I'm always looking for coding mentors or collaborators.</p>
+            
+            <a href="mailto:george074musa@gmail.com?subject=Hello Musa!" class="btn primary" style="margin-bottom: 15px;">
+                <i class="fas fa-envelope"></i> Send me an Email
+            </a>
+
+            <button onclick="copyEmail()" id="copyBtn" class="btn secondary" style="width: 100%; cursor: pointer;">
+                <i class="fas fa-copy"></i> Copy Email Address
+            </button>
+        </div>
+    </main>
+
+    <script>
+        function copyEmail() {
+            navigator.clipboard.writeText("george074musa@gmail.com");
+            const btn = document.getElementById('copyBtn');
+            btn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+            setTimeout(() => { btn.innerHTML = '<i class="fas fa-copy"></i> Copy Email Address'; }, 2000);
+        }
+    </script>
+    <footer>&copy; 2026 Musa George</footer>
+</body>
+</html>
